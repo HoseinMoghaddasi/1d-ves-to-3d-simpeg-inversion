@@ -22,11 +22,35 @@ When dealing with undulating bedrock topographies, fault zones, or lateral facie
 3. **Robust Outlier Handling & Contact Preservation:** Includes a custom `DirectiveHuberDataReweighting` (`huber_cutoff = 1.5`) to down-weight noisy legacy readings, plus reduced vertical smoothness (`alpha_z = 0.25` vs. `alpha_x = alpha_y = 1.0`) to preserve sharp sub-horizontal contacts such as alluvial cover over resistive bedrock.
 4. **Sensitivity Masking & Interactive QA/QC:** Computes 95th-percentile normalized Jacobian sensitivity to eliminate electrode near-field singularities, exports an interactive 3D Plotly HTML model, and launches a 2D slice Jupyter dashboard (`X`, `Y`, `Z` slices across iterations).
 
+![True spatial distribution of electrodes A, B, M, and N at 1:1 scale](1790410576990.png)
+
+*Figure 1: True spatial distribution of current (A, B) and potential (M, N) electrodes at 1:1 scale across the intersecting radial 10-station Schlumberger VES survey (S1–S10), reconstructed from recorded sounding center coordinates, azimuths, and AB/2, MN/2 spacings.*
+
+![Structured Excel input matrix with reconstructed electrode coordinates](1790411401524.png)
+
+*Figure 2: Structured Excel input matrix displaying VES station identifiers, center coordinates (Center_E, Center_N), azimuths, AB/2 and MN/2 spacings, apparent resistivity (Ro_a), and reconstructed electrode coordinates (A_E, A_N, M_E, M_N, N_E, N_N, B_E, B_N) used to drive the 3D SimPEG inversion.*
+
+![Interactive Jupyter 2D slice dashboard at 40 m depth](1790410737770.png)
+
+*Figure 3: Interactive Jupyter QA/QC slice dashboard displaying a horizontal resistivity map slice (Z-Slice) at 40 m depth (Z = -40.0 m, Iteration 4, sensitivity threshold -2.50) across VES stations S1–S10.*
+
 ---
 
 ## Drill-Validated Results
 
 In the benchmark radial 10-station survey (`S1`–`S10`), the 3D SimPEG model resolved a sharp resistivity gradient at **35–40 m depth**, separating the conductive alluvial aquifer from the underlying resistive bedrock. Mapping the 3D basement topography identified **Station 8 (S8)** as the deepest bedrock depression—and subsequent drilling directly validated the sharp resistivity boundary predicted by the 3D model.
+
+![Horizontal resistivity depth slice at 20 m depth](1790410913527.jpg)
+
+*Figure 4: Horizontal resistivity slice at 20 m depth (35–155 Ω·m color scale) from the 3D SimPEG inversion across VES stations S1–S10, revealing widespread conductive alluvial cover (~55–75 Ω·m) around stations 7 and 9.*
+
+![Horizontal resistivity depth slice at 35 m depth](1790410929465.jpg)
+
+*Figure 5: Horizontal resistivity slice at 35 m depth (35–155 Ω·m color scale) capturing the sharp transition from conductive alluvial aquifer sediments to rising resistive bedrock (135–155 Ω·m) across the east, north, and south margins while stations 7 and 8 remain conductive.*
+
+![Horizontal resistivity depth slice at 50 m depth](1790410940889.jpg)
+
+*Figure 6: Horizontal resistivity slice at 50 m depth (35–155 Ω·m color scale) showing dominant resistive bedrock (135–155 Ω·m) across most of the survey area, with the deepest remaining low-resistivity anomaly localized near station 8 (S8).*
 
 ---
 
