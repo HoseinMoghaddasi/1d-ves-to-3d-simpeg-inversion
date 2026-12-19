@@ -1,7 +1,7 @@
 # Extracting 3D Realities from 1D Soundings: A SimPEG Workflow for Groundwater, Geotech, and Mining
 
 **Author:** Hosein Moghaddasi — Principal Exploration Geophysicist | Co-Founder, JK Geoscience Partners  
-**ORCID:** `0009-0008-0943-3407`  
+**ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)  
 **Original LinkedIn Article:** [Read on LinkedIn](https://www.linkedin.com/pulse/extracting-3d-realities-from-1d-soundings-simpeg-hosein-moghaddasi-yqrne/)  
 **Complete Python Implementation:** [`ves_1d_to_3d_simpeg.py`](ves_1d_to_3d_simpeg.py)
 
@@ -75,4 +75,5 @@ You cannot turn any random set of isolated 1D soundings into a reliable 3D model
 **Hosein Moghaddasi** — Principal Exploration Geophysicist | Co-Founder, **JK Geoscience Partners** (Regional Hub: Muscat, Oman · Remote Worldwide).  
 - **Email:** moghaddasihosein64@gmail.com  
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)  
-- **ORCID:** `0009-0008-0943-3407`
+- **ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)
+- **Website:** [https://hoseinmoghaddasi.github.io](https://hoseinmoghaddasi.github.io)
